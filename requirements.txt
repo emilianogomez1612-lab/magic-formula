@@ -1,4 +1,4 @@
 streamlit
 pandas
 plotly
-tradingview-screener
+tradingview-screener==3.2.2
